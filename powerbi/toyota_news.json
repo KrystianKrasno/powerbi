@@ -1,7 +1,14 @@
 {
   "source": "Toyota Canada Media",
-  "fetched_at": "2026-11-30T22:12:27.784776+00:00",
+  "fetched_at": "2026-12-02T06:41:17.151373+00:00",
   "articles": [
+    {
+      "date": "DEC 01, 2026",
+      "title": "Toyota Canada releases November sales results",
+      "description": "TORONTO, December 1, 2026 – Electrified vehicles led record November sales for Toyota Canada Inc. (TCI), leading both Toyota and Lexus brands to record November sales.",
+      "image_url": "https://toyotacanada.scene7.com/is/image/toyotacanada/2026_Toyota_RAV4_Limited-17-crop?$Media-Thumbnail$",
+      "url": "https://media.toyota.ca/en/releases/2026/toyota-canada-releases-november-sales-results.html"
+    },
     {
       "date": "NOV 10, 2026",
       "title": "Toyota celebrates one millionth RAV4 sold in Canada",
@@ -29,13 +36,6 @@
       "description": "TORONTO, September 24, 2026 – In recognition of his global automotive leadership that has brought passion, performance and purpose into modern mobility, Akio Toyoda, chairman of the board, Toyota Motor Corporation (TMC), was inducted into the Automotive Hall of Fame last night in Detroit.",
       "image_url": "https://toyotacanada.scene7.com/is/image/toyotacanada/AHOF-DOE_20260923_0060?$Media-Thumbnail$",
       "url": "https://media.toyota.ca/en/releases/2026/toyota-motor-corporation-chairman-akio-toyoda-inducted-into-the-.html"
-    },
-    {
-      "date": "SEP 01, 2026",
-      "title": "Toyota Canada releases August sales results",
-      "description": "TORONTO, September 1, 2026 – Electrified vehicles led August sales for Toyota Canada Inc. (TCI), reaching a record of 14,461 electrified units sold last month, up 35.6% year over year (YOY).",
-      "image_url": "https://toyotacanada.scene7.com/is/image/toyotacanada/2026_Toyota_RAV4_HEV_Woodland_033-crop?$Media-Thumbnail$",
-      "url": "https://media.toyota.ca/en/releases/2026/toyota-canada-releases-august-sales-results.html"
     }
   ]
 }
